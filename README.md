@@ -223,3 +223,4 @@ Any other sector name is also accepted — these just have optimized search quer
    - `SECRET_KEY` = any long random string
 
 No database needed — fully in-memory! ✅
+updated
